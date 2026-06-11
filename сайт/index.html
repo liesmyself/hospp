@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Больница</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Городская Больница №1</h1>
+  <a href="index.html">Главная</a> 
+  <a href="about.html">О нас</a> 
+  <a href="schedule.html">Расписание</a> 
+</header>
+
+<div class="main">
+  <img src="images/hospital.jpg" alt="фото больницы" width="400">
+  <h2>Добро пожаловать!</h2>
+  <p>Городская больница №1 находится в городе Кокшетау. Мы работаем уже более 50 лет и помогаем людям со всей области.</p>
+  <p>У нас работают опытные врачи. Есть современное оборудование для диагностики и лечения.</p>
+  <p>Принимаем пациентов с понедельника по пятницу с 8 утра до 6 вечера. Скорая помощь работает круглосуточно.</p>
+</div>
+
+<div class="main">
+  <h2>Отделения</h2>
+  <table border="1">
+    <tr>
+      <th>Отделение</th>
+      <th>Описание</th>
+    </tr>
+    <tr>
+      <td>Кардиология</td>
+      <td>Лечение болезней сердца</td>
+    </tr>
+    <tr>
+      <td>Хирургия</td>
+      <td>Плановые и срочные операции</td>
+    </tr>
+    <tr>
+      <td>Неврология</td>
+      <td>Лечение нервной системы</td>
+    </tr>
+    <tr>
+      <td>Педиатрия</td>
+      <td>Помощь детям до 18 лет</td>
+    </tr>
+  </table>
+</div>
+
+<div class="main">
+    <h3>Онлайн запись на приём</h3>
+
+    <form onsubmit="alert('Ваша заявка успешно принята!'); return false;">
+
+        <input type="text" placeholder="ФИО" required><br><br>
+
+        <input type="tel" placeholder="Телефон" required><br><br>
+
+        <button type="submit">Отправить заявку</button>
+
+    </form>
+</div>
+
+<div class="main" id="contacts">
+  <h2>Контакты</h2>
+  <p>Телефон: +7 (777) 123-45-67</p>
+  <p>Адрес: г. Кокшетау, ул. Больничная, 1</p>
+  <p>Режим работы: Пн-Пт 8:00 - 18:00</p>
+</div>
+
+<footer>
+  <p>&copy; 2024 Городская Больница №1</p>
+  <p>Телефон: +7 (777) 123-45-67</p>
+</footer>
+
+</body>
+</html>
